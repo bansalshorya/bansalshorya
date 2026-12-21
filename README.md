@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shorya-bansal-2266b3318/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Shorya on LinkedIn"></a>
-  <a href="https://portfolio-gray-two-60.vercel.app/"><img src="https://img.shields.io/badge/Karigari-View%20my%20work-B74722?style=for-the-badge&logo=vercel&logoColor=white" alt="Karigari - View my portfolio"></a>
+  <a href="https://portfolio-gray-two-60.vercel.app/"><img src="https://img.shields.io/badge/Live%20Portfolio-B74722?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio"></a>
   <a href="https://github.com/bansalshorya?tab=repositories"><img src="https://img.shields.io/badge/All%20repositories-252B3A?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"></a>
 </p>
 
