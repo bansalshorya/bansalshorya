@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/shorya-bansal-2266b3318/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Shorya on LinkedIn"></a>
   <a href="#featured-projects"><img src="https://img.shields.io/badge/Explore%20my%20work-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work"></a>
   <a href="https://github.com/bansalshorya?tab=repositories"><img src="https://img.shields.io/badge/All%20repositories-252B3A?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"></a>
 </p>
